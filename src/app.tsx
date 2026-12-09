@@ -1,5 +1,6 @@
 import { useState } from "react";
-
+const asset = (path: string) =>
+  ${import.meta.env.BASE_URL}${path};
 const services = [
   {
     number: "01",
@@ -28,12 +29,12 @@ const services = [
 ];
 
 const projects = [
-  ["Kiwaro", "Home Interiors", "Bangalore", "/media/work-kiwaro.webp"],
-  ["Avera", "Hospitality", "Bangalore", "/media/work-avera.webp"],
-  ["Koho", "Food and Beverage", "Bangalore", "/media/work-koho.webp"],
-  ["Kura", "Food and Beverage", "Bangalore", "/media/work-kura.webp"],
-  ["Pibbles Bakery", "Food and Beverage", "Bangalore", "/media/work-pibbles.webp"],
-  ["Dr. Pal's NewME", "Health and Wellness", "Chennai", "/media/work-newme.webp"],
+  ["Kiwaro", "Home Interiors", "Bangalore", asset("media/work-kiwaro.webp")],
+  ["Avera", "Hospitality", "Bangalore", asset("media/work-avera.webp")],
+  ["Koho", "Food and Beverage", "Bangalore", asset("media/work-koho.webp")],
+  ["Kura", "Food and Beverage", "Bangalore", asset("media/work-kura.webp")],
+  ["Pibbles Bakery", "Food and Beverage", "Bangalore", asset("media/work-pibbles.webp")],
+  ["Dr. Pal's NewME", "Health and Wellness", "Chennai", asset("media/work-newme.webp")],
 ];
 
 const faqs = [
@@ -76,7 +77,11 @@ export default function App() {
         )}
       </div>}
 
-      <section id="top" className="hero">
+     <section
+  id="top"
+  className="hero"
+  style={{ backgroundImage: `url("${asset("media/hero.jpg")}")` }}
+>
         <div className="hero-shade" />
         <div className="hero-content">
           <h1>We design <em>brands</em><br />for businesses<br />that want to win</h1>
@@ -123,13 +128,13 @@ export default function App() {
           <article>
             <small><i /> Live · Publicly available</small><h3>Brandauditor.ai</h3>
             <p>Domain, social, trademark, and search availability for a new brand name in one workflow.</p>
-            <img src="/media/product-audit.png" alt="Brandauditor product" />
+            <img src={asset("media/product-audit.png")} alt="Brandauditor product" />
             <a href="#">Try it <Arrow /></a>
           </article>
           <article>
             <small><i /> Internal · Coming soon</small><h3>Operations Command Center</h3>
             <p>The platform we run NOW Media on. CRM, scopes, projects, invoicing, and AI assistants.</p>
-            <img src="/media/product-command.png" alt="Operations Command Center" />
+            <img src={asset("media/product-command.png")} alt="Operations Command Center" />
             <a href="#">Build one for your business <Arrow /></a>
           </article>
         </div>
@@ -180,7 +185,7 @@ export default function App() {
 
       <section className="beyond">
         <div><h2>Beyond the <span>Brief</span>.</h2><p>A mini-documentary series where founders and operators talk about the brief, the build, and what shipped.</p></div>
-        <a className="video-card" href="#"><img src="/media/beyond.jpg" alt="Beyond the Brief" /><i>▶</i><b>The Invictus Rebrand <Arrow /></b></a>
+        <a className="video-card" href="#"><img src={asset("media/beyond.jpg")} alt="Beyond the Brief" /><i>▶</i><b>The Invictus Rebrand <Arrow /></b></a>
       </section>
 
       <section className="faq">
