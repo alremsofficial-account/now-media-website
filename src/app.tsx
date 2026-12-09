@@ -1,5 +1,8 @@
 import { useState } from "react";
 
+const asset = (path: string) =>
+  `${import.meta.env.BASE_URL}${path}`;
+
 const services = [
   {
     number: "01",
@@ -28,12 +31,12 @@ const services = [
 ];
 
 const projects = [
-  ["Kiwaro", "Home Interiors", "Bangalore", "/media/work-kiwaro.webp"],
-  ["Avera", "Hospitality", "Bangalore", "/media/work-avera.webp"],
-  ["Koho", "Food and Beverage", "Bangalore", "/media/work-koho.webp"],
-  ["Kura", "Food and Beverage", "Bangalore", "/media/work-kura.webp"],
-  ["Pibbles Bakery", "Food and Beverage", "Bangalore", "/media/work-pibbles.webp"],
-  ["Dr. Pal's NewME", "Health and Wellness", "Chennai", "/media/work-newme.webp"],
+  ["Kiwaro", "Home Interiors", "Bangalore", asset("media/work-kiwaro.webp")],
+  ["Avera", "Hospitality", "Bangalore", asset("media/work-avera.webp")],
+  ["Koho", "Food and Beverage", "Bangalore", asset("media/work-koho.webp")],
+  ["Kura", "Food and Beverage", "Bangalore", asset("media/work-kura.webp")],
+  ["Pibbles Bakery", "Food and Beverage", "Bangalore", asset("media/work-pibbles.webp")],
+  ["Dr. Pal's NewME", "Health and Wellness", "Chennai", asset("media/work-newme.webp")],
 ];
 
 const faqs = [
