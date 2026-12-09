@@ -1,0 +1,10 @@
+{
+  "description": "Explore Now Media’s digital marketing and creative services, discover its work, and connect with the team to grow your brand online.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
