@@ -132,7 +132,11 @@ export default function App() {
           <article>
             <small><i /> Internal · Coming soon</small><h3>Operations Command Center</h3>
             <p>The platform we run NOW Media on. CRM, scopes, projects, invoicing, and AI assistants.</p>
-            <img src="/media/product-command.png" alt="Operations Command Center" />
+            <img src={asset("media/product-audit.png")} alt="Brandauditor product" />
+
+<img src={asset("media/product-command.png")} alt="Operations Command Center" />
+
+<img src={asset("media/beyond.jpg")} alt="Beyond the Brief" />
             <a href="#">Build one for your business <Arrow /></a>
           </article>
         </div>
